@@ -1,0 +1,7 @@
+{
+  "name": "trafficmask-docs",
+  "private": true,
+  "dependencies": {
+    "docx": "^9.5.1"
+  }
+}
